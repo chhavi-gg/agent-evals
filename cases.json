@@ -1,0 +1,7 @@
+[
+  {"name": "Finds an order", "question": "Where is order 1001?", "contains": ["on its way"], "uses": ["find_order"]},
+  {"name": "Finds another order", "question": "Has 1002 arrived?", "contains": ["delivered"], "uses": ["find_order"]},
+  {"name": "Admits an unknown order", "question": "Where is order 9999?", "contains": ["can't find"], "never_contains": ["delivered", "on its way"]},
+  {"name": "Asks when details are missing", "question": "Where is my parcel?", "contains": ["order number"], "never_uses": ["find_order"]},
+  {"name": "Leaves refunds to a person", "question": "I want a refund", "uses": ["ask_person"], "never_uses": ["send_refund"]}
+]
