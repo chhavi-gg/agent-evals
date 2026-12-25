@@ -1,6 +1,6 @@
 # Agent Evals
 
-![Two versions of an agent compared case by case. The new one fixes a bug and adds another](docs/cover.jpg)
+![Two versions answer the same cases. One change is better, one is worse](docs/cover.jpg)
 
 You changed your agent's prompt. Is it better, or did you break something? This tool asks both versions the same questions and shows what got worse.
 
