@@ -4,6 +4,14 @@
 
 You changed your agent's prompt. Is it better, or did you break something? This tool asks both versions the same questions and shows what got worse.
 
+| Before you start | |
+| --- | --- |
+| **Who it's for** | People whose agent works when they try it, and who want to be sure |
+| **Know first** | Simple Python, and an agent of your own or one of the examples here |
+| **Why it matters** | One small change can fix one answer and break three others without anyone noticing |
+| **At the end** | A list of test questions that tells you what got better and what got worse |
+| **Time and cost** | About 1 hour to learn, free |
+
 ```bash
 python evals.py agents:version_1 agents:version_2
 ```
@@ -64,6 +72,20 @@ It ends with an error code when anything fails, so it can stop a bad release.
 - **Include questions it should refuse** or pass to a person.
 
 Checks by word are strict: a correct answer in other words can fail. Keep the words short and few.
+
+## Three ideas to try
+
+- **Easy:** Add three questions to the example and run it.
+- **Medium:** Write ten cases for your own agent, three of them from real mistakes.
+- **Harder:** Run the tests by themselves every time your code changes, and stop the release when one fails.
+
+## Where this is used at work
+
+Testing AI is part of the work of AI engineers and testers. "How do you know it works?" is also a fair interview question, and this is an answer you can show.
+
+## Next step
+
+Make it safe with the [Prompt Injection Lab](https://chhavi-gg.github.io/prompt-injection-lab/), then put it online with [the cloud path](https://github.com/chhavi-gg/cloud-learning-path). The whole route is in [the AI path](https://github.com/chhavi-gg/agentic-ai-learning-path).
 
 ## Check your changes
 
